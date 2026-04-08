@@ -1,0 +1,39 @@
+<h2 class="mb-4">Dashboard</h2>
+
+<div class="row g-3">
+  <div class="col-md-3">
+    <div class="card text-white bg-primary">
+      <div class="card-body">
+        <h5>Total Expenses</h5>
+        <p class="fs-4">{{ totalExpense() | currency }}</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-md-3">
+    <div class="card text-white bg-success">
+      <div class="card-body">
+        <h5>Number of Expenses</h5>
+        <p class="fs-4">{{ transactionCount() }}</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-md-3">
+    <div class="card text-white bg-danger">
+      <div class="card-body">
+        <h5>Highest Expense</h5>
+        <p class="fs-4">{{ highestExpense() | currency }}</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-md-3">
+    <div class="card text-white bg-info">
+      <div class="card-body">
+        <h5>Average Expense per Transaction</h5>
+        <p class="fs-5">{{ averageExpense() | currency }}</p>
+      </div>
+    </div>
+  </div>
+</div>

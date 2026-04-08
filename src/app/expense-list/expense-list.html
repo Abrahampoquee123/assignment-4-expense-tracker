@@ -1,0 +1,17 @@
+<p>expense-list works!</p>
+<h2 class="mb-4">Expenses</h2>
+
+<div class="card p-3">
+  @if (expenses().length === 0) {
+    <p class="text-muted mb-0">
+      No expenses yet. Add one from "Add Expense".
+    </p>
+  } @else {
+    @for (expense of expenses(); track expense.id) {
+      <app-expense-item
+        [expense]="expense"
+        (delete)="onDelete($event)"
+      ></app-expense-item>
+    }
+  }
+</div>
